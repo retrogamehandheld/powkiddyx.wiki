@@ -1,0 +1,1 @@
+Future home of the PowKiddy X18 Wiki page
