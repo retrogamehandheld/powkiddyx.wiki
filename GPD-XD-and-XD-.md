@@ -1,0 +1,1 @@
+Future home of the GPD XD and XD+ page
