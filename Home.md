@@ -1,6 +1,6 @@
 # The PowKiddy X18
 
-The PowKiddy X18 is a cheap folding Android gaming device with built in controls. Unfortunately it has no Play Store access out of the box, nor does it have a custom ROM.
+The PowKiddy X18 is a cheap folding Android gaming device with built in controls. Unfortunately it has no Play Store access out of the box, nor does it have a custom ROM as of the time of writing.
 
 ## Specs
 
