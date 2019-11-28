@@ -1,6 +1,6 @@
 # The PowKiddy X18
 
-The PowKiddy X18 is a cheap folding Android gaming device with built in controls. Unfortunately it has no Play Store access out of the box, nor does it have a custom ROM as of the time of writing.
+The PowKiddy X18 is a cheap folding Android gaming device with built in controls. Unfortunately it has no Play Store access out of the box, however, this can be alleviated by flashing a clean-type rom provided by the Manufacturer.
 
 ## Specs
 
@@ -18,7 +18,7 @@ The PowKiddy X18 is a cheap folding Android gaming device with built in controls
 ## Warning! The Below Information is still being tested! Warning!
 ### Danger Will Robinson!
 
-At this time, there is a way to create and flash a pre-rooted boot.img file to the X18, allowing PlayStore and it's associated services to be installed.  The following information was modified from https://romprovider.com/2019/01/create-pre-rooted-patched-boot-img-magisk/.
+At this time, there is a way to create and flash a pre-rooted boot.img file to the X18, allowing for root access, which can allow heavy modification of the device.  The following information was modified from https://romprovider.com/2019/01/create-pre-rooted-patched-boot-img-magisk/.
 
 **Utilities required:** <br>
 * Device: [Magisk manager](https://romprovider.com/2018/12/download-magisk-18-0-magisk-manager-6-1-0/)
