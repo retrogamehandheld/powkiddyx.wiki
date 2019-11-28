@@ -18,7 +18,7 @@ This procedure outlines how a bootloader lock should be done.
 4. Go into Development Settings and enable the following:
 - USB Debugging
 - OEM Bootloader Unlocking
-5. Go onto your computer and install the MTK Drivers, SP Flash Tools and ADB/Fastboot Platform Tools.
+5. Go onto your computer and install the MTK Drivers, SP Flash Tool and ADB/Fastboot Platform Tools.
 6. Turn off your Powkiddy X18 
 7. Open up SP Tool Flash 
 8. Choose the downloaded scatter file
@@ -32,3 +32,5 @@ This procedure outlines how a bootloader lock should be done.
 16. It should have put you in fastboot mode.
 17. In a cmd on your computer, type "fastboot oem unlock". It should pull up a screen on the X18 asking to push volume up to proceed, or volume down to cancel. Proceeding will cause your device to be factory reset. Confirm with volume up if you want to be able to proceed with future development for the device, such as custom roms and installing Play Store. Confirming will also likely void any warranty with Powkiddy, which you likely don't have anyway.
 Tips for the volume button: Try to either continuously spam the volume up or hold it down for as long as possible. 
+
+To continue with installing the custom rom, follow this guide: [Backing Up Partitions Guide](https://github.com/retrogamehandheld/powkiddyx18/wiki/Backing-up-partitions)
