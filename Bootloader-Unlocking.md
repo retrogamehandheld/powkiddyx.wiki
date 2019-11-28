@@ -23,7 +23,8 @@ This procedure outlines how a bootloader lock should be done.
 7. Open up SP Tool Flash 
 8. Choose the downloaded scatter file
 9. It should list a lot of partitions
-10. On the blank space beside lk under where it says "location", click that and navigate to the downloaded lk file.
+10. On the blank space beside lk under where it says "location", click that and navigate to the downloaded lk file. (reference picture below)
+![(Image unable to be displayed)](https://raw.githubusercontent.com/retrogamehandheld/powkiddyx18/master/images/selectlk.png)
 11. Make sure SP Tool Flash says download only, and click download
 12. After clicking download, plug in your Powkiddy X18 **while still turned off**
 13. It should for a second say "Downloading DA" and then it'll move onto flashing.
