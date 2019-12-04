@@ -18,7 +18,7 @@ and then drag in the mtk-su binary from explorer. (Note, this is likely under Do
 then add /data/local/tmp to the end of it.
 Your command should look something like
 `adb push (User files location on windows or location to home folder on Linux)/Downloads/mtk-su_rXX/arm/mtk-su /data/local/tmp`
-4. Download this script [https://raw.githubusercontent.com/retrogamehandheld/powkiddyx18/master/x18_partition_backup.sh](https://raw.githubusercontent.com/retrogamehandheld/powkiddyx18/master/x18_partition_backup.sh) huge thanks to [@Madpinger](https://github.com/madpinger) for making this.
+4. Download this script [https://raw.githubusercontent.com/madpinger/x18/master/x18_partition_backup.sh](https://raw.githubusercontent.com/madpinger/x18/master/x18_partition_backup.sh) huge thanks to [@Madpinger](https://github.com/madpinger) for making this.
 5. Follow the same procedure as 3 but instead of dragging in the location of the script (the script should be called x18_partition_backup.sh). Also, make sure you have your micro SD card in the device and that it works properly.
 6. Type in `adb shell`
 7. If the cmd says "X18:" you can proceed to run these commands
