@@ -5,7 +5,7 @@ Finish this guide before starting.
 Please note that this ROM is called "Clean-Ish" because itcame from the manufacturer, and while it's noticably less bloated than the stock PowKiddy ROM, and has Play Store, it may not be 100% clean to some people's standards. It's still a dramatic improvement. 
 
 # Install
-1. Download the Clean-Ish ROM files from here:
+1. Download the Clean-Ish ROM files from here: [Clean-Ish ROM](https://drive.google.com/file/d/1GKkg4jEMhNsHw104w4s2Tsb_j7uw8vNZ/view)
 2. Extract the files, and make sure you have a scatter file present.
 3. Open up your SPFlash Tool, and open the scatter file you just unzipped. Make sure all the entries listed have a file selected.
 4. **_unplug your device_**
