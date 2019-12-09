@@ -2,4 +2,19 @@
 Finish this guide before starting.
 1. [Backing up Partitions](https://github.com/retrogamehandheld/powkiddyx18/wiki/Backing-up-partitions)
 
-## As of now, we can't provide full instructions on installing this rom due to it not being available to us (only one person outside of the manufacturer is in possession of it)
+Please note that this ROm is called "Clean-Ish" because itcame from the manufacturer, and while it's noticably less bloated than the stock PowKiddy ROM, and has Play Store, it may not be 100% clean to some people's standards. It's still a dratic improvement. 
+
+# Install
+1. Download the Clean-Ish ROM files from here:
+2. Extract the files, and make sure you have a scatter file present.
+3. Open up your SPFlash Tool, and open the scatter file you just unzipped. Make sure all the entries listed have a file selected.
+4. **_unplug your device_**
+5. In SP Flash Tools, select Firmware Upgrade, and Download
+6. NOW, plug in your device
+7. When the flash is completed, unplug your device and reboot
+8. This reboot step should take a long while. You should see an animated version of the logo on the bakc of the screen while it's working. 
+9. Eventually you'll boot to the OS. Immediately shut down.
+10. Go back to SP Flash Tools, unselect everything, and change the boot image file to the one located in the Rooted Boot subfolder of your ZIP file (magisk_patched.img)
+11. Download this file to your device (do not use firmware upgrade this time)
+12. Disconnect your device and reboot
+13. (Optional) when your device comes back up, install magisk manager from the Magisk website
