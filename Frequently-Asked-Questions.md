@@ -3,7 +3,8 @@ Quite a lot actually, please see the table below. As far as non-technical differ
 
 xxxx | PowKiddy X18 | GPD XD+  
 ------- | ---------- | ---- 
-CPU Cores | MTK 8163 Quad core 1.3GHz x 4  | MTK 8176 Hexa Core 1.7Ghz x 4/2.1 GHz x 2
+CPU Cores | MTK8163 Quad core 64 bit | MTK8176 Hexa Core 64 bit
+CPU Speeds | 4 x 1.3 GHz | 4 x 1.7 GHz, 2 x 2.1 Ghz
 RAM | 2 GB | 4 GB
 Screen  | 5.5 inch 720p | 5 Inch 720p
 WiFi | Single Band 802.11a/b/g/n | Dual Band 802.11a/b/g/n/ac
