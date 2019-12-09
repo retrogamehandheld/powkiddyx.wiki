@@ -2,7 +2,7 @@
 Finish this guide before starting.
 1. [Backing up Partitions](https://github.com/retrogamehandheld/powkiddyx18/wiki/Backing-up-partitions)
 
-Please note that this ROm is called "Clean-Ish" because itcame from the manufacturer, and while it's noticably less bloated than the stock PowKiddy ROM, and has Play Store, it may not be 100% clean to some people's standards. It's still a dratic improvement. 
+Please note that this ROm is called "Clean-Ish" because itcame from the manufacturer, and while it's noticably less bloated than the stock PowKiddy ROM, and has Play Store, it may not be 100% clean to some people's standards. It's still a dramatic improvement. 
 
 # Install
 1. Download the Clean-Ish ROM files from here:
