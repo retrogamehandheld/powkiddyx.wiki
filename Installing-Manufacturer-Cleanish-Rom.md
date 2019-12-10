@@ -4,6 +4,8 @@ Finish this guide before starting.
 
 Please note that this ROM is called "Clean-Ish" because itcame from the manufacturer, and while it's noticably less bloated than the stock PowKiddy ROM, and has Play Store, it may not be 100% clean to some people's standards. It's still a dramatic improvement. 
 
+## Make sure you have a good, solid, stable USB cable for the entirety of this process. If your USB cable, or USB port, is at all unreiable, switch to a different one before starting. 
+
 # Install
 1. Download the Clean-Ish ROM files from here: [Clean-Ish ROM](https://drive.google.com/file/d/1GKkg4jEMhNsHw104w4s2Tsb_j7uw8vNZ/view)
 2. Extract the files, and make sure you have a scatter file present.
