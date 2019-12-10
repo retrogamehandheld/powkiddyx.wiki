@@ -22,4 +22,4 @@ Please note that this ROM is called "Clean-Ish" because it came from the manufac
 11. Download this file to your device (do not use firmware upgrade this time)
 12. Disconnect your device and reboot
 13. (Optional) when your device comes back up, install magisk manager from the Magisk website
-14. (Optional) Install link2sd and remove adups. Look for FOTA in system applications and uninstall it. To completely remove this, also do this: in shell, run `adb shell` then `su` to get root, then finally `pm uninstall com.adups.fota` to remove all trace, but second part can't run without app removed.
+14. (Optional, requires 13 too) Install link2sd and remove adups. Look for FOTA in system applications and uninstall it. To completely remove this, also do this: in shell, run `adb shell` then `su` to get root, then finally `pm uninstall com.adups.fota` to remove all trace, but second part can't run without app removed.
