@@ -2,11 +2,17 @@
 
 ## The files made by the guide should not be shared unless you know what you are doing. They contain device specific info, such as the Serial Number. It's highly recommended to not share proinfo, because it's believed to have the Serial Number.
 
-**Utilities Required:**
+**Common Utilities Required:**
 - Device:*32GB or above sized Micro SD card*
+- PC: [Download the release from here (under current version) and extract it](https://forum.xda-developers.com/android/development/amazing-temp-root-mediatek-armv8-t3922213)
+
+**Windows Utilities Required:**
 - PC: [ADB/Fastboot Platform Tools](https://romprovider.com/2017/08/download-latest-adb-fastboot-tools/)
 - PC: [MTK Drivers](https://androidmtk.com/download-mtk-usb-all-drivers)
-- PC: [Download the release from here (under current version) and extract it](https://forum.xda-developers.com/android/development/amazing-temp-root-mediatek-armv8-t3922213)
+
+**Linux Utilities Required:**
+- PC: [ADB/Fastboot Platform Tools] sudo apt install adb
+
 
 ## Note: you should already have USB Debugging turned on
 
