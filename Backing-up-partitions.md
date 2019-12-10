@@ -33,4 +33,4 @@ Your command should look something like
 10. Copy all of the files off of the micro SD to a folder somewhere safe. It is recommended to compress the files using a program such as 7-zip to make it into a .zip or .7z file as a lot of space is saved by doing that (likely a few GBs)
 11. Keep your backed up partitions in multiple safe places as they are your tool to unbrick your device if you mess up anywhere along the line.
 
-Once you have all of these partitions backed up, you are prepared to continue on installing a custom rom (see guide linked): [Installing Manufacturer Clean-ish Rom](https://github.com/retrogamehandheld/powkiddyx18/wiki/Installing-Manufacturer-Clean-ish-Rom)
+Once you have all of these partitions backed up, you are prepared to continue on installing a custom rom (see guide linked): [Installing Manufacturer Clean-ish Rom](https://github.com/retrogamehandheld/powkiddyx18/wiki/Installing-Manufacturer-Cleanish-Rom)
