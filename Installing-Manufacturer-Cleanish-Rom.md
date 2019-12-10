@@ -6,6 +6,8 @@ Please note that this ROM is called "Clean-Ish" because it came from the manufac
 
 ## Make sure you have a good, solid, stable USB cable for the entirety of this process. If your USB cable, or USB port, is at all unreliable, switch to a different one before starting. 
 
+### Note that on linux systems, modemmanager conflicts with linux version of SPFlash. Uninstall it using sudo apt uninstall modemmanager , and after finishing this guide, reinstall using sudo apt install modemmanager .
+
 # Install
 1. Download the Clean-Ish ROM files from here: [Clean-Ish ROM](https://drive.google.com/file/d/1GKkg4jEMhNsHw104w4s2Tsb_j7uw8vNZ/view)
 2. Extract the files, and make sure you have a scatter file present.
