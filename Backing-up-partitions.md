@@ -33,7 +33,7 @@ Your command should look something like
 10. Copy all of the files off of the micro SD to a folder somewhere safe. It is recommended to compress the files using a program such as 7-zip to make it into a .zip or .7z file as a lot of space is saved by doing that (likely a few GBs)
 11. Keep your backed up partitions in multiple safe places as they are your tool to unbrick your device if you mess up anywhere along the line.
 
-Entire partitions list should be like this:
+Entire partitions list (img files) should be like this:
 
 ![list of partitions, 24 images and file sizes.](https://i.imgur.com/PBO0Mkk.png)
 
