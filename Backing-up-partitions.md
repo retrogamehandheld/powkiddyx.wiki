@@ -6,11 +6,11 @@
 - Device:*32GB or above sized Micro SD card*
 - PC: [Download the release from here (under current version) and extract it](https://forum.xda-developers.com/android/development/amazing-temp-root-mediatek-armv8-t3922213)
 
-**Windows Utilities Required:**
+**If using Windows: Utilities Required:**
 - PC: [ADB/Fastboot Platform Tools](https://romprovider.com/2017/08/download-latest-adb-fastboot-tools/)
 - PC: [MTK Drivers](https://androidmtk.com/download-mtk-usb-all-drivers)
 
-**Linux Utilities Required:**
+**If using Linux: Utilities Required:**
 - PC: ADB utility, install by `sudo apt install adb`
 
 
