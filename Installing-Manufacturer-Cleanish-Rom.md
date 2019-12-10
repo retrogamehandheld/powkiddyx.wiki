@@ -2,9 +2,9 @@
 Finish this guide before starting.
 1. [Backing up Partitions](https://github.com/retrogamehandheld/powkiddyx18/wiki/Backing-up-partitions)
 
-Please note that this ROM is called "Clean-Ish" because itcame from the manufacturer, and while it's noticably less bloated than the stock PowKiddy ROM, and has Play Store, it may not be 100% clean to some people's standards. It's still a dramatic improvement. 
+Please note that this ROM is called "Clean-Ish" because it came from the manufacturer, and while it's noticeably less bloated than the stock PowKiddy ROM, and has Play Store, it may not be 100% clean to some people's standards. It's still a dramatic improvement. 
 
-## Make sure you have a good, solid, stable USB cable for the entirety of this process. If your USB cable, or USB port, is at all unreiable, switch to a different one before starting. 
+## Make sure you have a good, solid, stable USB cable for the entirety of this process. If your USB cable, or USB port, is at all unreliable, switch to a different one before starting. 
 
 # Install
 1. Download the Clean-Ish ROM files from here: [Clean-Ish ROM](https://drive.google.com/file/d/1GKkg4jEMhNsHw104w4s2Tsb_j7uw8vNZ/view)
@@ -14,7 +14,7 @@ Please note that this ROM is called "Clean-Ish" because itcame from the manufact
 5. In SP Flash Tools, select Firmware Upgrade, and Download
 6. NOW, plug in your device
 7. When the flash is completed, unplug your device and reboot
-8. This reboot step should take a long while. You should see an animated version of the logo on the bakc of the screen while it's working. 
+8. This reboot step should take a long while. You should see an animated version of the logo on the back of the screen while it's working. 
 9. Eventually you'll boot to the OS. Immediately shut down.
 10. Go back to SP Flash Tools, unselect everything, and change the boot image file to the one located in the Rooted Boot subfolder of your ZIP file (magisk_patched.img)
 11. Download this file to your device (do not use firmware upgrade this time)
