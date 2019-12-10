@@ -14,4 +14,4 @@ Battery | 5000 mAh | 6000 mAh
 
 
 ### What's the difference between this and the PowKiddy X15?<br>
-Other than form factor, they're very similar devices and perform similarly. 
+Other than form factor, they're very similar devices and perform similarly. They, however, do not share roms. Flashing x18 into x15 will brick device.
