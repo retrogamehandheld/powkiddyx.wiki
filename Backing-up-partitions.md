@@ -8,7 +8,7 @@
 - PC: [MTK Drivers](https://androidmtk.com/download-mtk-usb-all-drivers)
 - PC: [Download the release from here (under current version) and extract it](https://forum.xda-developers.com/android/development/amazing-temp-root-mediatek-armv8-t3922213)
 
-(Note: you should already have USB Debugging turned on)
+## Note: you should already have USB Debugging turned on
 
 1. Download the latest link from this website this guide first [Mtk-su](https://forum.xda-developers.com/android/development/amazing-temp-root-mediatek-armv8-t3922213) and extract it
 2. Open a cmd/terminal
