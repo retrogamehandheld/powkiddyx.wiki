@@ -6,6 +6,8 @@ This procedure outlines how a bootloader lock should be done.
 
 **MEGA IMPORTANT: This guide does not work as of now because we have not been given the fixed lk, however this will work once we have it**
 
+**You still can flash Clean-ish rom without this. This is for making TWRP or such.**
+
 **Utilities required:** <br>
 * PC: [ADB/Fastboot Platform Tools](https://romprovider.com/2017/08/download-latest-adb-fastboot-tools/)
 * PC: [SP Flash Tool](https://spflashtool.com/download/)
