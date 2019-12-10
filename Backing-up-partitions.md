@@ -11,7 +11,7 @@
 - PC: [MTK Drivers](https://androidmtk.com/download-mtk-usb-all-drivers)
 
 **Linux Utilities Required:**
-- PC: [ADB/Fastboot Platform Tools] sudo apt install adb
+- PC: ADB utility, install by sudo apt install adb
 
 
 ## Note: you should already have USB Debugging turned on
