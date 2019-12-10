@@ -6,7 +6,7 @@ Please note that this ROM is called "Clean-Ish" because it came from the manufac
 
 ## Make sure you have a good, solid, stable USB cable for the entirety of this process. If your USB cable, or USB port, is at all unreliable, switch to a different one before starting. 
 
-### Note that on linux systems, modemmanager conflicts with linux version of SPFlash. Uninstall it using sudo apt uninstall modemmanager , and after finishing this guide, reinstall using sudo apt install modemmanager .
+### Note that on linux systems, modemmanager conflicts with linux version of SPFlash. Uninstall it using `sudo apt uninstall modemmanager` , and after finishing this guide, reinstall using `sudo apt install modemmanager` .
 
 # Install
 1. Download the Clean-Ish ROM files from here: [Clean-Ish ROM](https://drive.google.com/file/d/1GKkg4jEMhNsHw104w4s2Tsb_j7uw8vNZ/view)
@@ -22,4 +22,4 @@ Please note that this ROM is called "Clean-Ish" because it came from the manufac
 11. Download this file to your device (do not use firmware upgrade this time)
 12. Disconnect your device and reboot
 13. (Optional) when your device comes back up, install magisk manager from the Magisk website
-14. (Optional) Install link2sd and remove adups. Look for FOTA in system applications and uninstall it. To completely remove this, also do this: in shell, run adb shell then su to get root, then finally pm uninstall com.adups.fota to remove all trace, but second part can't run without app removed.
+14. (Optional) Install link2sd and remove adups. Look for FOTA in system applications and uninstall it. To completely remove this, also do this: in shell, run `adb shell` then `su` to get root, then finally `pm uninstall com.adups.fota` to remove all trace, but second part can't run without app removed.
