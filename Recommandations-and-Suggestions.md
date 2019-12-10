@@ -13,4 +13,4 @@ None of those are required, but in most cases, it will improve your experience w
 1. Mupens64Plus FZ: N64 emulator, runs very well for most games. [Google Play](https://play.google.com/store/apps/details?id=org.mupen64plusae.v3.fzurita&hl=en_US)
 2. Dolphin - some games run well but gamecube and above is little overpowering for x18. [Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)
 3. Google maps can be installed on this since it has working GPS. [Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.maps&hl=en_US)
-4. RetroArch on Android works well on this device up to PSX games, and also serves as an acceptable gaming frontend. 
+4. RetroArch on Android works well on this device up to PSX games, and also serves as an acceptable gaming frontend. [Google Play](https://play.google.com/store/apps/details?id=com.retroarch)
