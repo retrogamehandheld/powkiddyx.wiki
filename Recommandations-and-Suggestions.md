@@ -14,3 +14,18 @@ None of those are required, but in most cases, it will improve your experience w
 2. Dolphin - some games run well but gamecube and above is little overpowering for x18. [Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)
 3. Google maps can be installed on this since it has working GPS. [Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.maps&hl=en_US)
 4. RetroArch on Android works well on this device up to PSX games, and also serves as an acceptable gaming frontend. [Google Play](https://play.google.com/store/apps/details?id=com.retroarch)
+
+
+### Immersive Mode: Permanently disable soft controls
+WARNING!  This method can be risky ! 
+_(Other options will be coming later if you don't want to do this method, you can also just search google till then)_
+This assumes you have installed the Manufacture Cleanish Rom.  The X18 has hw navigation buttons, so we will edit the /system/build.prop file to permanently disable the soft controls.  
+1.  Install Busybox from the play store and follow its setup to get vi on your x18.  
+2.  Use adb shell and once at the X18 prompt, use su to gain root.  You can also use the mtk-su for this if you don't have su available. 
+3. Remount the /system partition: `mount -o rw,remount /system`
+4. Edit the /system/build.prop file with vi: `vi /system/build.prop` 
+At the very end of this file, on a new line add (press i to enter insert mode): `qemu.hw.mainkeys=1`
+After the edit, save and exit vi (esc to exit insert mode. :wq to write and save the file).
+5. Reboot.  You now have your full screen for use at all times. 
+
+Enjoy!
