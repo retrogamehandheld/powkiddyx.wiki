@@ -17,9 +17,9 @@ None of those are required, but in most cases, it will improve your experience w
 
 
 ### Immersive Mode: Permanently disable soft controls
-WARNING!  This method can be risky ! 
+WARNING!  This method can be risky ! You have your backups made right ?
 _(Other options will be coming later if you don't want to do this method, you can also just search google till then)_
-This assumes you have installed the Manufacture Cleanish Rom.  The X18 has hw navigation buttons, so we will edit the /system/build.prop file to permanently disable the soft controls.  
+This assumes you have installed the Manufacture Clean-ish Rom.  The X18 has hw navigation buttons, so we will edit the /system/build.prop file to permanently disable the soft controls.  
 1.  Install Busybox from the play store and follow its setup to get vi on your x18.  
 2.  Use adb shell and once at the X18 prompt, use su to gain root.  You can also use the mtk-su for this if you don't have su available. 
 3. Remount the /system partition: `mount -o rw,remount /system`
