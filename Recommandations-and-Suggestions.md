@@ -19,9 +19,9 @@ None of those are required, but in most cases, it will improve your experience w
 
 ### Immersive Mode: Permanently disable soft controls
 There is 4 options, starting with easiest to hardest:
-1. (no soft app?)
-2. Install [short cutter](https://play.google.com/store/apps/details?id=com.leedroid.shortcutter), then in adb shell first do `su` for root, then `pm grant com.leedroid.shortcutter android.permission.WRITE_SECURE_SETTINGS` to make shortcutter work. In Launcher group, Advanced - look for "Immersive mode". It hides top bar and soft buttons. Just swipe down to show it again briefly.
-3: use Tasker app. [Tasker, paid app](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm)
+1: Install [Hide Nav Bar](https://play.google.com/store/apps/details?id=com.conena.navigation.bar.remover) requires root. Very easy.
+2: use Tasker app. [Tasker, paid app](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm)
+3: Install [short cutter](https://play.google.com/store/apps/details?id=com.leedroid.shortcutter), then in adb shell first do `su` for root, then `pm grant com.leedroid.shortcutter android.permission.WRITE_SECURE_SETTINGS` to make shortcutter work. In Launcher group, Advanced - look for "Immersive mode". It hides top bar and soft buttons. Just swipe down to show it again briefly.
 4: Remove them forever, details below.
 WARNING!  This method can be risky ! You have your backups made right ?
 _(Other options will be coming later if you don't want to do this method, you can also just search google till then)_
