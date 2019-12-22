@@ -24,4 +24,4 @@ Please note that this ROM is called "Clean-Ish" because it came from the manufac
 
 ### When you are finished, you might want to modify it further to have better experience.
 
-[Recommandations and suggestions](https://github.com/retrogamehandheld/powkiddyx18/wiki/Recommandations-and-Suggestions/)
+[Recommendations and suggestions](https://github.com/retrogamehandheld/powkiddyx18/wiki/Recommendations-and-Suggestions/)
