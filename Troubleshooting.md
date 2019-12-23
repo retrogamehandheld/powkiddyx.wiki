@@ -16,6 +16,6 @@ After uninstalling some of the preinstalled apps, such as PPSSPP, with Link2SD, 
 8. Once you have root access, as indicated by a #, type in "cd /storage/sdcard0/Download" 
 9. Type in "ls". It should say the name of whatever is in your Downloads folder on your X18, make sure the apk for the app you downloaded is there.
 10. To make sure that the error is correct, type in "pm install (name of apk file)". It should give you an error about something not matching between the old package and new one. If so, continue on.
-11. Type in "pm uninstall (package name)" where package name is told by the name of the apk you downloaded.
+11. Type in "pm uninstall (package name)" where package name is told by the name of the apk you downloaded. You can proceed to the next step if it says "Success"
 Ex: org.ppsspp.ppsspp_1.9.3-19030000_minAPI9(arm64-v8a)(nodpi)_apkmirror.com.apk would have the package name org.ppsspp.ppsspp 
 12. After that, try running "pm install (apk file name)". If it says "Success", you can go to the Play Store and update the app to the latest Play Store version without errors. If not, ask for help in the Retro Game Handhelds Discord Server. 
