@@ -14,7 +14,7 @@ Special notes:<br>
 3. Open the SPFlash Tool ([download here](https://spflashtool.com/download/)), and open the scatter file you just unzipped. Make sure all the entries listed have a file selected.
 4. **_unplug your device_**
 5. In SP Flash Tools, select Firmware Upgrade, and Download
-6. NOW, plug in your device
+6. NOW, plug in your device. You should see the device connect and a progress bar along the bottom of the SPFlash window.
 7. When the flash is completed, unplug your device and reboot
 8. This reboot step should take a long while. You should see an animated version of the logo on the back of the screen while it's working. 
 9. Eventually you'll boot to the OS. Immediately shut down.
