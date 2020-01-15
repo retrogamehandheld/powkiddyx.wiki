@@ -1,12 +1,12 @@
-### Bootloader Unlock
+**This guide does not work as of now because we have not been given the fixed lk**
+
+**You still can flash Clean-ish rom without this. This is for making TWRP or such.**
 
 This procedure outlines how a bootloader lock should be done.
 
 **IMPORTANT: Bootloader unlocking will erase all of your personal data on your device, back up important data before starting.**
 
 **MEGA IMPORTANT: This guide does not work as of now because we have not been given the fixed lk, however this will work once we have it**
-
-**You still can flash Clean-ish rom without this. This is for making TWRP or such.**
 
 **Utilities required:** <br>
 * PC: [ADB/Fastboot Platform Tools](https://romprovider.com/2017/08/download-latest-adb-fastboot-tools/)
