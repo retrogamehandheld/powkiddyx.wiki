@@ -1,5 +1,5 @@
 ### What's the difference between this and the GPD XD+?<br>
-Quite a lot actually, please see the table below. As far as non-technical differences go, the speakers in the XD+ are definitely inferior, as are the shoulder buttons. 
+Quite a lot actually, please see the table below. As far as non-technical differences go, the speakers in the XD+ are definitely inferior, as are the shoulder buttons and the screen. TheXD+'s 5 GHz WiFi radio is better for streaming games through SteamLink. 
 
 xxxx | PowKiddy X18 | GPD XD+  
 ------- | ---------- | ---- 
@@ -14,4 +14,4 @@ Battery | 5000 mAh | 6000 mAh
 
 
 ### What's the difference between this and the PowKiddy X15?<br>
-Other than form factor, they're very similar devices and perform similarly. They, however, do not share roms. Flashing x18 into x15 will brick device.
+Other than form factor, they're very similar devices and perform similarly. They, however, do not share firmware 100%. Flashing x18 into x15 will brick device.
