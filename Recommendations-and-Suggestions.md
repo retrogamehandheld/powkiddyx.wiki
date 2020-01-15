@@ -1,5 +1,3 @@
-# incomplete.
-
 # Recommendations and Suggestions 
 
 None of those are required, but in most cases, it will improve your experience with your PowKiddy X18.
