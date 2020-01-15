@@ -7,7 +7,7 @@ CPU Cores | MTK8163 Quad core 64 bit | MTK8176 Hexa Core 64 bit
 CPU Speeds | 4 x 1.3 GHz | 4 x 1.7 GHz, 2 x 2.1 Ghz
 RAM | 2 GB | 4 GB
 Screen  | 5.5 inch 720p | 5 Inch 720p
-WiFi | Single Band 802.11a/b/g/n | Dual Band 802.11a/b/g/n/ac
+WiFi | Single Band 802.11b/g/n | Dual Band 802.11a/b/g/n/ac
 Internal Storage | 16 GB | 32 GB
 External expansion | MicroSD | MicroSD
 Battery | 5000 mAh | 6000 mAh
