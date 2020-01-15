@@ -11,7 +11,7 @@
 - PC: [MTK Drivers](https://androidmtk.com/download-mtk-usb-all-drivers)
 
 **If using Linux: Utilities Required:**
-- PC: ADB utility, install by `sudo apt install adb`
+- PC: ADB utility, install by `sudo apt install adb` or "sudo yum install adb'
 
 
 ## Note: you should already have USB Debugging turned on
@@ -33,7 +33,7 @@ Your command should look something like
 - `chmod 755 x18_partition_backup.sh`
 - `./mtk-su`
 - `./x18_partition_backup.sh`
-(Note: the ./x18_partition_backup.sh command will take a really long time to run, so get comfortable doing something else for a while)
+(Note: the ./x18_partition_backup.sh command will take a really long time to run, as in hours, maybe even overnight, so get comfortable doing something else for a while)
 8. After running all of those commands successfully, type in "exit" in the adb shell, unplug your Powkiddy X18 from your computer, and safely eject your micro SD card (the easiest way would be to turn off the device and then remove the micro SD card).
 9. Plug in the micro SD to your computer. You should see all of the different partitions made using this guide on the SD. 
 10. Copy all of the files off of the micro SD to a folder somewhere safe. It is recommended to compress the files using a program such as 7-zip to make it into a .zip or .7z file as a lot of space is saved by doing that (likely a few GBs)
