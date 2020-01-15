@@ -11,7 +11,7 @@ Special notes:<br>
 # Install Procedure
 1. Download the Clean-Ish ROM files from here: [Clean-Ish ROM](https://drive.google.com/file/d/1GKkg4jEMhNsHw104w4s2Tsb_j7uw8vNZ/view)
 2. Extract the files
-3. Open the SPFlash Tool ([download here](https://spflashtool.com/download/)), and select the scatter file named KMT8163_EMMC_h55_mt8163_60_n_ForSW - Copy.txt in"Step 3 - Flash\Clean Rom\" . Make sure all the entries listed have a file selected.
+3. Open the SPFlash Tool ([download here](https://spflashtool.com/download/)), and select the scatter file named KMT8163_EMMC_h55_mt8163_60_n_ForSW - Copy.txt in "Step 3 - Flash\Clean Rom\" . Make sure all the entries listed have a file selected.
 4. **_unplug your device and make sure it's powered off_**
 5. In SP Flash Tools, select Firmware Upgrade, and Download
 6. NOW, plug in your device. You should see the device connect and a progress bar along the bottom of the SPFlash window.
