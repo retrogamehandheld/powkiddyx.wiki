@@ -1,5 +1,5 @@
 ### What's the difference between this and the GPD XD+?<br>
-Quite a lot actually, please see the table below. As far as non-technical differences go, the speakers in the XD+ are definitely inferior, as are the shoulder buttons and the screen. TheXD+'s 5 GHz WiFi radio is better for streaming games through SteamLink. 
+Quite a lot actually, please see the table below. As far as non-technical differences go, the speakers in the XD+ are definitely inferior, as are the shoulder buttons and the screen. The XD+'s 5 GHz WiFi radio is better for streaming games through SteamLink. 
 
 xxxx | PowKiddy X18 | GPD XD+  
 ------- | ---------- | ---- 
