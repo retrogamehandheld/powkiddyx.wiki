@@ -20,10 +20,10 @@
 2. Open a cmd/terminal
 3. With your Powkiddy X18 plugged in with USB Debugging turned on, type in 
 `adb push ` 
-and then drag in the mtk-su binary from explorer. (Note, this is likely under Downloads/mtk-su_rXX/arm/mtk-su)
+and then drag in the mtk-su binary from explorer. (Note, this is likely under \Step 2 - Backup\adb push\mtk-su)
 then add /data/local/tmp to the end of it.
 Your command should look something like
-`adb push (User files location on windows or location to home folder on Linux)/Downloads/mtk-su_rXX/arm/mtk-su /data/local/tmp`
+`adb push (User files location on windows or location to home folder on Linux)\Step 2 - Backup\adb push\mtk-su /data/local/tmp`
 4. Download this script [https://raw.githubusercontent.com/madpinger/x18/master/x18_partition_backup.sh](https://raw.githubusercontent.com/madpinger/x18/master/x18_partition_backup.sh) huge thanks to [@Madpinger](https://github.com/madpinger) for making this.
 5. Follow the same procedure as 3 but instead of dragging in the location of the script (the script should be called x18_partition_backup.sh). Also, make sure you have your micro SD card in the device and that it works properly.
 6. Type in `adb shell`
