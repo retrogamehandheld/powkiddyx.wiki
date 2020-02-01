@@ -9,13 +9,15 @@ None of those are required, but in most cases, it will improve your experience w
 4. In magisk manager, click the button with 3 lines, click magisk hide, and hide magisk from the google play store and services. 
 5. Install launcher better suited to X18, more akin to tv launchers. [Play search for tv launchers](https://play.google.com/store/search?q=tv%20launcher&c=apps&hl=en_US). [Ugoos TV Launcher](https://play.google.com/store/apps/details?id=com.app.ugooslauncher&hl=en_US) seem to be well suited for x18, and it works with physical controls. [The DIG Frontend](https://play.google.com/store/apps/details?id=com.digdroid.alman.dig) is gaming specific, includes screenshots and sorting by genre, and also works well via controller. [Apex Launcher](https://play.google.com/store/apps/details?id=com.anddoes.launcher) Also works ok with a controller, but is not made with a basic controller in mind.
 6. Put the X18 in a more tablet-like state. Apps seem to function better in the Powkiddy's orientation in this state. Follow [Tablet Mode Guide](https://github.com/retrogamehandheld/powkiddyx18/wiki/Tablet-Mode)
+7. PPSSPP are of different build and have different permissions, it's highly recommanded for you to uninstall it and install version in Play Market. See [Troubleshooting](https://github.com/retrogamehandheld/powkiddyx18/wiki/Troubleshooting)
 
-### Suggestions: Note PPSSPP for PSP emulation is already included.
+### Suggestions: 
 1. Mupens64Plus FZ: N64 emulator, runs very well for most games. [Google Play](https://play.google.com/store/apps/details?id=org.mupen64plusae.v3.fzurita&hl=en_US)
-2. Dolphin - some games run well but gamecube and above is little overpowering for x18. [Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu)
+2. Dolphin - some games run well but gamecube and above is little overpowering for x18. [Google Play](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu) Does not use hardware controls by default, but you can remap to use them.
 3. Google maps can be installed on this since it has working GPS. [Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.maps&hl=en_US)
 4. RetroArch on Android works well on this device up to PSX games, and also serves as an acceptable gaming frontend. [Google Play](https://play.google.com/store/apps/details?id=com.retroarch)
 5. Use one of options to remove soft controls for better view area. See below
+6. PPSSPP, PSP emulator - but do not use build-in one, see above.
 
 
 ### Immersive Mode: Permanently disable soft controls
