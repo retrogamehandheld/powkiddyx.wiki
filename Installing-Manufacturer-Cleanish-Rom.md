@@ -1,3 +1,4 @@
+## Note that this procedure also applies to the PowKiddy X15, but that uses a different ROM file as specified
 ## Before starting this process you MUST make a complete backup using the guide linked below! Otherwise you may be unable to recover your bricked device!
 ### [Backing up Partitions](https://github.com/retrogamehandheld/powkiddyx18/wiki/Backing-up-partitions)
 
@@ -9,7 +10,9 @@ Special notes:<br>
 5. _**Make sure you have completed your partition backup process before starting!**_ This is not a typo, it's important enough for us to remind you three times. 
 
 # Install Procedure
-1. Download the Clean-Ish ROM files from here: [Clean-Ish ROM](https://drive.google.com/file/d/1GKkg4jEMhNsHw104w4s2Tsb_j7uw8vNZ/view)
+1. Download the Clean-Ish ROM files from here:
+* [Clean-Ish ROM for X18](https://drive.google.com/file/d/1GKkg4jEMhNsHw104w4s2Tsb_j7uw8vNZ/view)
+* [Clean-Ish ROM for X15](https://drive.google.com/file/d/1l6MnIMp5RScU6HmVtlZraSfkZimFxp6f/view)
 2. Extract the files
 3. Open the SPFlash Tool ([download here](https://spflashtool.com/download/)), and select the scatter file named KMT8163_EMMC_h55_mt8163_60_n_ForSW - Copy.txt in "Step 3 - Flash\Clean Rom\" . Make sure all the entries listed have a file selected.
 4. **_unplug your device and make sure it's powered off_**
