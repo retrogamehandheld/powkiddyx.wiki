@@ -20,6 +20,7 @@ The PowKiddy X18 is an inexpensive folding Android gaming device with built in c
 * Android version: 7 (Nougat)
 * External MicroSD slot: Yes
 * Battery: 5000 mAh
+* Wifi: 2.4 GHz (x18), 2.4/5 GHz (Xx5)
 * Charging Port: MicroUSB (x18), MicroUSB+Barrell (x15)
 * Internal Storage: 16 GB (x18), 32 GB (x15)
 * External Connectors: 2 x USB-A (x15 only)
