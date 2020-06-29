@@ -6,6 +6,8 @@
 
 [Purchase x15, Fast US shipping](https://www.walmart.com/ip/Powkiddy-X15-Android-Handheld-Game-Console-WiFi-Video-Game-Player-5-5-inch-Touch-Screen/633819494)
 
+![PowKiddy Devices](https://github.com/retrogamehandheld/powkiddyx/blob/master/powkiddyx.png?raw=true)
+
 The PowKiddy X18 is an inexpensive folding Android gaming device with built in controls, while the X15 is a Switch/GBA-form factor device with similar specs. Unfortunately neither has Play Store access out of the box, however, this can be alleviated by flashing a clean-type rom provided by the manufacturer.
 
 ## Specs
