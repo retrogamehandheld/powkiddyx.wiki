@@ -13,4 +13,4 @@ External expansion | MicroSD/USB-A | MicroSD | MicroSD
 Battery | 3000 mAh | 5000 mAh | 6000 mAh
 
 ### What's the difference between the X18 and the X15?<br>
-Not a lot as you can see above. The X15 has a different form factor, 32 GB of internal storage, and 2 USB-A expansion ports. otherwise it will perform similarly, though it will feel very different in the hands. 
+Not a lot as you can see above. The X15 has a different form factor, 32 GB of internal storage, and 2 USB-A expansion ports. otherwise it will perform similarly, though it will feel very different in the hands. The x15 apparently has 5 GHz WiFi, which will work better with SteamLink (though PowKiddy's spewcs only list 2.4 GHz setups). However, the X15 also has a much smaller battery and weaker speakers. 
