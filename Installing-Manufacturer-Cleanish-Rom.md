@@ -1,10 +1,10 @@
-## Note that this procedure also applies to the PowKiddy X15, but that uses a different ROM file as specified
+## Note that this procedure also applies to both the PowKiddy X15 and X18, but each uses a different ROM file as specified
 ## Before starting this process you MUST make a complete backup using the guide linked below! Otherwise you may be unable to recover your bricked device!
 ### [Backing up Partitions](https://github.com/retrogamehandheld/powkiddyx18/wiki/Backing-up-partitions)
 
 Special notes:<br>
 1. Make sure you completed the backup process _**first**_.
-2. Tthis ROM is called "Clean-Ish" because it came from the manufacturer, and while it's significantly less bloated than the stock PowKiddy ROM, and has Play Store, it may not be 100% clean to some people's standards. It's still a dramatic improvement and makes the device very usable. 
+2. This ROM is called "Clean-Ish" because it came from the manufacturer, and while it's significantly less bloated than the stock PowKiddy ROM, and has Play Store, it may not be 100% clean to some people's standards. It's still a dramatic improvement and makes the device very usable. 
 3. On linux systems, modemmanager conflicts with linux version of SPFlash. Use your package manager to uninstall it and reinstall it after you're done .
 4. Make sure you have a good, solid, stable USB cable for the entirety of this process. If your USB cable, or USB port, is at all unreliable, switch to a different one before starting. 
 5. _**Make sure you have completed your partition backup process before starting!**_ This is not a typo, it's important enough for us to remind you three times. 
